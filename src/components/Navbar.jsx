@@ -6,7 +6,7 @@ function Navbar() {
     <nav className="navbar navbar-expand-lg bg-white py-3">
       <div className="container">
         <a className="navbar-brand fw-bold fs-3" href="#">
-          DG<span className="text-warning">.</span>
+        Deepak Web solutions<span className="text-warning">.</span>
         </a>
 
         <button

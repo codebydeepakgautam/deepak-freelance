@@ -8,7 +8,7 @@ function Footer() {
         <div className="row align-items-center text-center text-md-start">
           <div className="col-md-6">
             <h4 className="fw-bold text-white">
-              DG<span className="text-info">.</span>
+              Deepak Web solutions<span className="text-info">.</span>
             </h4>
             <p className="text-white-50 mb-0">
               Freelance Web Developer
