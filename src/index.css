@@ -1,0 +1,269 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-blue: #073B80;
+  --dark-blue: #061F49;
+  --light-blue: #0B55A5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--primary-blue);
+  color: white;
+}
+
+.navbar {
+  background: var(--dark-blue) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.navbar-brand,
+.nav-link {
+  color: white !important;
+}
+
+.nav-link:hover {
+  color: #93c5fd !important;
+}
+
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    #061F49,
+    #073B80,
+    #0B55A5
+  );
+  color: white;
+  min-height: 90vh;
+}
+
+.hero-section p {
+  color: #dbeafe !important;
+}
+
+.hero-section h1 {
+  color: white;
+}
+
+.hero-image-wrapper {
+  padding: 10px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 30px;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.btn-dark {
+  background: white !important;
+  color: #073B80 !important;
+  border: none !important;
+  font-weight: 600;
+}
+
+.btn-outline-dark {
+  color: white !important;
+  border-color: white !important;
+}
+
+.btn-outline-dark:hover {
+  background: white !important;
+  color: #073B80 !important;
+}
+
+.text-warning {
+  color: #93c5fd !important;
+}
+
+.badge.bg-warning {
+  background: white !important;
+  color: #073B80 !important;
+}
+
+
+
+.services-section {
+  background: linear-gradient(135deg, #061F49, #073B80);
+}
+
+.service-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.service-icon {
+  font-size: 38px;
+}
+
+.service-link {
+  color: #073B80;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.service-link:hover {
+  color: #0B55A5;
+}
+
+
+
+
+.projects-section {
+  background: #061F49;
+}
+
+.project-card {
+  background: #ffffff;
+  color: #171717;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.project-number {
+  color: #073B80;
+  font-weight: 800;
+  font-size: 22px;
+}
+
+
+
+.pricing-section {
+  background: linear-gradient(135deg, #061F49, #073B80);
+}
+
+.pricing-card {
+  background: #ffffff;
+  color: #171717;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.popular-plan {
+  border: 3px solid #93c5fd;
+}
+
+
+
+
+.contact-section {
+  background: linear-gradient(135deg, #061F49, #073B80);
+}
+
+.contact-form {
+  background: #ffffff;
+  color: #171717;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: #073B80;
+  box-shadow: 0 0 0 0.2rem rgba(7,59,128,0.15);
+}
+
+.contact-info h6 {
+  color: #93c5fd;
+}
+
+
+
+
+.footer-section {
+  background: #04152f;
+}
+
+.footer-section a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+.footer-section a:hover {
+  color: #93c5fd;
+}
+
+
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-section img {
+    max-width: 280px;
+    margin: 25px auto;
+  }
+}
+
+@media (max-width: 767px) {
+  section {
+    padding: 55px 15px !important;
+  }
+
+  h1 {
+    font-size: 36px !important;
+  }
+
+  h2 {
+    font-size: 28px !important;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    padding: 15px 0;
+  }
+
+  .card {
+    margin-bottom: 18px;
+  }
+
+  .hero-section {
+    padding-top: 45px;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
