@@ -267,3 +267,13 @@ body {
     text-align: center;
   }
 }
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  width: 100%;
+  background: #073B80;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
